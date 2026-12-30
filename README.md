@@ -1,5 +1,9 @@
 # wefact-mcp
 
+<!-- mcp-name: io.github.NickAldewereld/wefact-mcp -->
+
+[![wefact-mcp MCP server](https://glama.ai/mcp/servers/NickAldewereld/wefact-mcp/badges/score.svg)](https://glama.ai/mcp/servers/NickAldewereld/wefact-mcp)
+
 [![PyPI version](https://img.shields.io/pypi/v/wefact-mcp.svg)](https://pypi.org/project/wefact-mcp/)
 [![Python](https://img.shields.io/pypi/pyversions/wefact-mcp.svg)](https://pypi.org/project/wefact-mcp/)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
